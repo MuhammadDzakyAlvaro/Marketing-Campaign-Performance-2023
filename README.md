@@ -1,6 +1,6 @@
 # Marketing Campaign Performance 2023
 
-**>Independent Project**
+>**Independent Project**
 
 >The dataset I used is a synthetic dataset that I came across while learning data cleaning through YouTube. Initially, I chose to work with it out of curiosity and decided to turn it into a personal project. After performing data cleaning using Python, I used AI to help develop a business case tailored to the available data. I then proceeded to create visualizations using Tableau and interpret the results to address the business questions outlined in the business case.
 
